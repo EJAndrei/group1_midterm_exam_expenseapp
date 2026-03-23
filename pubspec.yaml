@@ -10,7 +10,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  provider: ^6.1.2   # State management for shared state
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  http: ^1.2.1
 
 dev_dependencies:
   flutter_test:
